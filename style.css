@@ -1,0 +1,80 @@
+/* ===== Reset e base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0A0F24, #1B2A6B, #2F80ED);
+    color: #fff;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+/* ===== Cabeçalhos ===== */
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #ffdd00, #ff8800);
+    -webkit-background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 20px rgba(255, 217, 0, 0.4);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+/* Animação de brilho */
+@keyframes glow {
+    0% { text-shadow: 0 0 10px rgba(255, 200, 0, .3); }
+    100% { text-shadow: 0 0 25px rgba(255, 170, 0, .8); }
+}
+
+/* ===== Parágrafos ===== */
+p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.07);
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+    border-left: 4px solid #ffae00;
+    animation: rise 1.2s ease forwards;
+    opacity: 0;
+}
+
+/* Animação suave subindo */
+@keyframes rise {
+    0% { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+/* ===== Main container ===== */
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ===== Destaque para mensagens ===== */
+main h1::before {
+    content: "🔥 ";
+}
+
+p:hover {
+    transform: scale(1.02);
+    transition: 0.2s;
+    border-left-color: #ffd000;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Instagram embed ===== */
+.instagram-media {
+    margin-top: 40px !important;
+    border-radius: 20px !important;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
